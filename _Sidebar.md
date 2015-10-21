@@ -1,1 +1,0 @@
-[Program facturare online gratuit](http://www.easybill.ro)
