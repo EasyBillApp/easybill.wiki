@@ -1,1 +1,1 @@
-You can find the EasyBill API specifications here
+The GitHub EasyBill project allows you to integrate with EasyBill platform using rest web services (see the [API Specifications](API-Specifications)) or to customize your experience with different invoice templates.
