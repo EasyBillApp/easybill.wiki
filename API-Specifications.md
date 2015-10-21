@@ -6,7 +6,8 @@ The input parameters can be sent as GET or POST parameters. The response is retu
 ## End-point
 `https://apps.easybill.ro/api/1.0/`
 
-## searchInvoice
+## Available methods
+### searchInvoice
 > The method returns the invoices of the logged-in customer. 
 
 Requests fields:
@@ -14,8 +15,41 @@ Requests fields:
 * startDate (o)
 * endDate (o)
 
-re
+Response
 
+
+    [
+      {
+      "invoiceCurrency": "RON",
+      "invoiceNumber": "8",
+      "clientTradeRegistryOffice": "",
+      "invoiceDueDate": null,
+      "invoiceTotalAmount": "0",
+      "invoiceIssueDate": "29.09.2015",
+      "clientName": "",
+      "invoiceOutstandingBalance": "0",
+      "invoiceId": "90048854",
+      "invoiceIsCancelled": "0",
+      "invoiceSerie": "CF",
+      "invoiceIsFinished": "1",
+      "clientNationalUniqueIdentifier": ""
+      },
+      {
+      "invoiceCurrency": "RON",
+      "invoiceNumber": "7",
+      "clientTradeRegistryOffice": "j17/4445/2012",
+      "invoiceDueDate": null,
+      "invoiceTotalAmount": "300",
+      "invoiceIssueDate": "29.09.2015",
+      "clientName": "Test srl",
+      "invoiceOutstandingBalance": "300",
+      "invoiceId": "90048790",
+      "invoiceIsCancelled": "0",
+      "invoiceSerie": "CF",
+      "invoiceIsFinished": "1",
+      "clientNationalUniqueIdentifier": "ro30012556"
+      }
+   ]
 
 
 Additional parameters:
