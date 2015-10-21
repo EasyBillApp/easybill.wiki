@@ -49,7 +49,7 @@ Response
       "invoiceSerie": "CF",
       "invoiceIsFinished": "1",
       }
-   ]
+     ]
 
 
 Additional parameters:
