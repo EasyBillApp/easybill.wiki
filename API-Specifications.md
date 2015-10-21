@@ -20,34 +20,34 @@ Response
 
     [
       {
+      "clientName": "",
+      "clientNationalUniqueIdentifier": ""
+      "clientTradeRegistryOffice": "",
       "invoiceCurrency": "RON",
       "invoiceNumber": "8",
-      "clientTradeRegistryOffice": "",
       "invoiceDueDate": null,
       "invoiceTotalAmount": "0",
       "invoiceIssueDate": "29.09.2015",
-      "clientName": "",
       "invoiceOutstandingBalance": "0",
       "invoiceId": "90048854",
       "invoiceIsCancelled": "0",
       "invoiceSerie": "CF",
       "invoiceIsFinished": "1",
-      "clientNationalUniqueIdentifier": ""
       },
       {
+      "clientName": "Test srl",
+      "clientNationalUniqueIdentifier": "ro30012556"
+      "clientTradeRegistryOffice": "j17/4445/2012",
       "invoiceCurrency": "RON",
       "invoiceNumber": "7",
-      "clientTradeRegistryOffice": "j17/4445/2012",
       "invoiceDueDate": null,
       "invoiceTotalAmount": "300",
       "invoiceIssueDate": "29.09.2015",
-      "clientName": "Test srl",
       "invoiceOutstandingBalance": "300",
       "invoiceId": "90048790",
       "invoiceIsCancelled": "0",
       "invoiceSerie": "CF",
       "invoiceIsFinished": "1",
-      "clientNationalUniqueIdentifier": "ro30012556"
       }
    ]
 
