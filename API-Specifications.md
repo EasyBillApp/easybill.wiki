@@ -7,7 +7,7 @@ The input parameters can be sent as GET or POST parameters. The response is retu
 `https://apps.easybill.ro/api/1.0/`
 
 ## Available methods
-### searchInvoice
+### searchInvoices
 > The method returns the invoices of the logged-in customer. 
 
 Requests fields:
