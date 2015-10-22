@@ -18,7 +18,8 @@ Requests fields:
 * startDate (o)
 * endDate (o)
 
-Response
+Response:
+> An array with details related to issue invoice
 
 
     [
