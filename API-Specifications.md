@@ -4,13 +4,16 @@ The page describes the main APIs exposed by the EasyBill platform. The integrati
 The input parameters can be sent as GET or POST parameters. The response is returned in the response body as JSON/XML object.
 
 ## End-point
-`https://apps.easybill.ro/api/1.0/`
+`https://apps.easybill.ro/api/`
 
 ## Available methods
 ### searchInvoices
 > The method returns the invoices of the logged-in customer. 
 
 Requests fields:
+* SessionId (m)
+* AppUnique (m)
+* UserId (m)
 * clientId (o) - return the invoices of a particular customer
 * startDate (o)
 * endDate (o)
