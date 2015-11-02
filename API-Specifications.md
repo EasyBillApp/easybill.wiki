@@ -62,6 +62,7 @@ Request fields:
 * representativeIdetityTransportNumber (o)
 
 Examples
+
 	Generate a new invoice and add a product
 	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productName1=Produs%201&productQuantity1=1&productVAT1=24&productPrice1=10&productCurrency1=RON&invoiceStatus=1
 
