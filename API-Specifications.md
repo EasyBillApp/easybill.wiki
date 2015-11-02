@@ -14,6 +14,7 @@ Request fields:
 * Password (m)
 
 Response
+
 	{
 	   "Alias": "user-104",
 	   "status": 1,
