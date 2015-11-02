@@ -64,10 +64,12 @@ Request fields:
 * representativeIdetityTransportNumber (o)
 
 Response
+
 	{
 	   "status": 1,
 	   "ebInvoiceNo": "90086896"
 	}
+
 Examples
 
 	Generate a new invoice and add a product
