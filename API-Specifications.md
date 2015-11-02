@@ -168,6 +168,45 @@ Response:
      ]
 
 
+### searchClient
+> Returns a list with clients which match the search criteria
+
+Request fields:
+* SessionId (m)
+* AppUnique (m)
+* UserId (m)
+* query (o) - exact name or a substring/pattern
+
+Response
+
+	[
+		  {
+		  "clientCIF": "test1234",
+		  "clientBankAccount": "",
+		  "clientId": "40255",
+		  "clientCounty": "",
+		  "clientEmail": "",
+		  "clientPaymentTerms": "0",
+		  "clientName": "Client Test 1",
+		  "clientContactPerson": "",
+		  "clientNrRegCom": "",
+		  "clientAddressLine": "",
+		  "clientBank": ""
+	   },
+		  {
+		  "clientCIF": "RO123456",
+		  "clientBankAccount": "",
+		  "clientId": "63906",
+		  "clientCounty": "",
+		  "clientEmail": "cristi@easybill.ro",
+		  "clientPaymentTerms": "0",
+		  "clientName": "Easy Bill TestfTVA aÄ?bĂ®cČ™dČ›eĂ˘AÄ‚BĂŽCČ?DČšEĂ‚",
+		  "clientContactPerson": "Cristi",
+		  "clientNrRegCom": "J12/20/2003",
+		  "clientAddressLine": "Str. RĂ˘mnicu VĂ˘lcea nr. 14 bl. 39A sc. 2 ap. 47, Sector 3, BucureĹźti",
+		  "clientBank": ""
+	   }]
+
 
 ### downloadInvoice_fct
 > Returns the PDF file for the specified invoiceId
@@ -189,6 +228,20 @@ Examples
 	Invoice PDF Download – custom template
 	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&mode=api&sec=downloadInvoice_fct&nh=1&fact=4153&dim=2489&UserId=507
 
+
+### logoutUser
+> Destroys a particular session
+
+Request fields:
+* SessionId (m)
+* AppUnique (m)
+* UserId (m)
+
+Response
+
+	{
+		"status": 1
+	}
 
 Additional parameters:
 * xml = 1 (o) - set this field if you want the results to be returned as XML
