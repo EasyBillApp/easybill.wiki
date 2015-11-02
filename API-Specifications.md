@@ -28,6 +28,7 @@ Response
 
 Request fields:
 * SessionId (m)
+* json=1/xml=1 (m)
 * clientId (m)
 * clientName (m)
 * clientCIF (m) - National unique identifier
@@ -61,6 +62,11 @@ Request fields:
 * representativeIdetityTransportType (o)
 * representativeIdetityTransportNumber (o)
 
+Response
+	{
+	   "status": 1,
+	   "ebInvoiceNo": "90086896"
+	}
 Examples
 
 	Generate a new invoice and add a product
