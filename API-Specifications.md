@@ -256,20 +256,22 @@ Response
 		  {
 		  "isBlocked": "0",
 		  "userEmail": "test@easybill.ro",
+		  "userRoles": ",AppManager,",
 		  "userId": "99",
 		  "userName": "test@easybill.ro",
-		  "userAlias": "test",
-		  "isAPIUser": "0",
-		  "userCreationDate": "2013-02-16"
+		  "userAlias": "testy",
+		  "userCreationDate": "2013-02-16",
+		  "isAPIUser": "0"
 	   },
 		  {
 		  "isBlocked": "0",
 		  "userEmail": "test@easybill.ro",
+		  "userRoles": ",AppManager,",
 		  "userId": "507",
 		  "userName": "test-api",
 		  "userAlias": "user-507",
-		  "isAPIUser": "1",
-		  "userCreationDate": "2014-02-12"
+		  "userCreationDate": "2014-02-12",
+		  "isAPIUser": "1"
 	   }
 	]
 
