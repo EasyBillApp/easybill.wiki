@@ -243,6 +243,36 @@ Response
 		"status": 1
 	}
 
+### getUsers
+> Returns the list of company's EasyBill registered users
+Request fields:
+* SessionId (m)
+* AppUnique (m)
+* UserId (m)
+
+Response
+
+	[
+		  {
+		  "isBlocked": "0",
+		  "userEmail": "test@easybill.ro",
+		  "userId": "99",
+		  "userName": "test@easybill.ro",
+		  "userAlias": "test",
+		  "isAPIUser": "0",
+		  "userCreationDate": "2013-02-16"
+	   },
+		  {
+		  "isBlocked": "0",
+		  "userEmail": "test@easybill.ro",
+		  "userId": "507",
+		  "userName": "test-api",
+		  "userAlias": "user-507",
+		  "isAPIUser": "1",
+		  "userCreationDate": "2014-02-12"
+	   }
+	]
+
 Additional parameters:
 * xml = 1 (o) - set this field if you want the results to be returned as XML
 
