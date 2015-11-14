@@ -73,19 +73,19 @@ Response
 Examples
 
 	Generate a new invoice and add a product
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productName1=Produs%201&productQuantity1=1&productVAT1=24&productPrice1=10&productCurrency1=RON&invoiceStatus=1
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productName1=Produs%201&productQuantity1=1&productVAT1=24&productPrice1=10&productCurrency1=RON&invoiceStatus=1
 
 	Generate a new invoice and add a product in EUR
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productName1=Produs%201&productQuantity1=1&productVAT1=24&productPrice1=10&productCurrency1=EUR&invoiceStatus=1
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productName1=Produs%201&productQuantity1=1&productVAT1=24&productPrice1=10&productCurrency1=EUR&invoiceStatus=1
 
 	Generate the invoice and add a product from Product Catalogue with a different price
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productId1=2635&productQuantity1=1&productPrice1=15&invoiceStatus=1
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productId1=2635&productQuantity1=1&productPrice1=15&invoiceStatus=1
 
 	Generate the invoice and add a product from Product Catalogue
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productId1=2635&productQuantity1=1&invoiceStatus=1
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientName=Client%20Test&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productId1=2635&productQuantity1=1&invoiceStatus=1
 
 	Generate the invoice for an existing customer
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientId=2688&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productId1=2635&productQuantity1=1&invoiceStatus=1
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&mode=api&sec=createInvoice_fct&clientId=2688&json=1&&invoiceDate=2013-01-01&invoiceNoProducts=1&productId1=2635&productQuantity1=1&invoiceStatus=1
 
 
 ### addClient
@@ -115,7 +115,7 @@ Response
 
 Examples
 
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&mode=api&sec=addClient_fct&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&clientName=Client%20Name%201&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&mode=api&sec=addClient_fct&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&UserId=507&clientName=Client%20Name%201&clientCIF=Ro1234&clientNrRegCom=J11%2F12%2F2013
 
 
 
@@ -224,10 +224,10 @@ The methods returns the content of the PDF file
 Examples
 
 	Invoice PDF Download – standard template
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&mode=api&sec=downloadInvoice_fct&nh=1&fact=4153&dim=a4&UserId=507
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&mode=api&sec=downloadInvoice_fct&nh=1&fact=4153&dim=a4&UserId=507
 
 	Invoice PDF Download – custom template
-	https://apps.easybill.ro/cgibin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&mode=api&sec=downloadInvoice_fct&nh=1&fact=4153&dim=2489&UserId=507
+	https://apps.easybill.ro/cgi-bin/index.cgi?action=plugin&SessionId=7a29dceaa50d00e0a026ac1eff441986&AppUnique=44235149x19418608&mode=api&sec=downloadInvoice_fct&nh=1&fact=4153&dim=2489&UserId=507
 
 
 ### logoutUser
@@ -281,4 +281,3 @@ Additional parameters:
 
 > Legend
 > M - mandatory parameter
-> O - optional parameter
