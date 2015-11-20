@@ -7,3 +7,9 @@ The input parameters can be sent as GET or POST parameters. The response is retu
 
 ## End-point
 `https://apps.easybill.ro/api`
+
+Additional parameters:
+* xml = 1 (o) - set this field if you want the results to be returned as XML
+
+> Legend
+> M - mandatory parameter
