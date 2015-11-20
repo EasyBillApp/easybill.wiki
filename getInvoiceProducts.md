@@ -19,6 +19,7 @@ Response
 		  "productSN": "",
 		  "productUM": "",
 		  "productWarehouse": "",
+		  "isCancelled": "0",
 		  "productWarranty": ""
 	   },
 		  {
@@ -32,6 +33,7 @@ Response
 		  "productSN": "",
 		  "productUM": "",
 		  "productWarehouse": "",
+		  "isCancelled": "0",
 		  "productWarranty": ""
 	   }
 	]
