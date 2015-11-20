@@ -6,6 +6,7 @@ Request fields:
 * invoiceId (m)
 
 Response
+
 	[
 		  {
 		  "productCatalogueId": "3819",
