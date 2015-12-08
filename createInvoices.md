@@ -27,6 +27,7 @@ Request fields:
 * productQuantity$i (o)
 * productPrice$i (o)
 * productVAT$i (o)
+* productPriceIncludesVat$i (o) - if set to 1, indicates that the price already includes the VAT
 * productCurrency$i (o) - in case the currency is not the default one, the currency exchange will be automatically performed
 * productWarehouse$i (o)
 * representativeName (o)
