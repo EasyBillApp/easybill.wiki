@@ -5,7 +5,7 @@ Request fields:
 * fact (m) - invoiceId
 * nd=1 (m) - no header
 * dim (o) - template Id
-* is (o) - if is=mobile, no content option will be added in the header
+* is (o) - if is=mobileapp, no content option will be added in the header
 
 Response
 The methods returns the content of the PDF file
