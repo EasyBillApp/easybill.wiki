@@ -7,6 +7,7 @@ Requests fields:
 * clientId (o) - return the invoices of a particular customer
 * startDate (o)
 * endDate (o)
+* invoiceId (o)
 * is (o) - is=paid (returns only paid invoices), is=outstanding (returns only outstanding invoices)
 
 Response:
