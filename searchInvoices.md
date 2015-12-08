@@ -10,6 +10,8 @@ Requests fields:
 * invoiceId (o)
 * is (o) - is=paid (returns only paid invoices), is=outstanding (returns only outstanding invoices)
 
+If the startDate and endDate parameters are not specified, the method returns only the invoices from the last 30 days.
+
 Response:
 > An array with details related to issue invoice
 
