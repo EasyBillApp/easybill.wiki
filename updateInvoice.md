@@ -13,6 +13,7 @@ Returns the value (HTTP plain response)
 FieldId can have the following values:
 * invoiceDate
 * invoiceType (F-fiscal or P-proforma)
+* clientId (will automatically update the customer name, cui and trade registry number)
 * xCurrency - the currency of the invoice
 * xSerie - the invoice series
 * xInvoiceNumber - invoice number
