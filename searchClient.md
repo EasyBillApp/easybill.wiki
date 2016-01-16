@@ -5,7 +5,7 @@ Request fields:
 * AppUnique (m)
 * UserId (m)
 * query (o) - exact name or a substring/pattern
-
+* limit (o) - the number of results returned, if not set then 15 results will be returned
 Response
 
 	[
