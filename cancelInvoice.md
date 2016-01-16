@@ -4,7 +4,8 @@ Request fields:
 * SessionId (m)
 * invoiceId (m)
 
-Response
+Response:
+
 	{
 		"status": 0
 	}
