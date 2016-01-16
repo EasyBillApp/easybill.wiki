@@ -8,6 +8,7 @@ Request fields:
 * isAjax=1 (m)
 
 Response:
+
 	{
 		"status": 0
 	}
