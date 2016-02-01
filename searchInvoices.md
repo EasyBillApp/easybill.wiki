@@ -9,6 +9,7 @@ Requests fields:
 * endDate (o)
 * invoiceId (o)
 * is (o) - is=paid (returns only paid invoices), is=outstanding (returns only outstanding invoices)
+* invoiceType (o) - invoiceType=fiscal (returns only fiscal invoices), invoiceType=proforma (returns only proforma invoices), invoiceType=cancelled (returns only cancelled invoices)
 
 If the startDate and endDate parameters are not specified, the method returns only the invoices from the last 30 days.
 
