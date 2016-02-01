@@ -15,7 +15,7 @@ Request fields:
 * clientEmail (o)
 * clientBank (o)
 * clientBankAccount (o)
-* invoiceStatus (m) - 0 - pending, 1 - closed
+* invoiceStatus (m) - 0 - proforma, 1 - fiscal
 * invoiceDate (m) - issue date of the invoice
 * invoicePaymentTerms (o)
 * invoiceNoProducts (m) - total number of invoiced products
