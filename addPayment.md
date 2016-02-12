@@ -12,6 +12,7 @@ Request fields:
 * company (m) - payment company
 * amount (m) - payment amount 
 * currency (m) - payment currency
+* paymentType (m) - receipt/po
 
 
 Response:
