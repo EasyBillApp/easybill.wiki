@@ -5,7 +5,7 @@ Request fields:
 * AppUnique (m)
 * UserId (m)
 * invoiceId (m)
-* type=c (m) - receipt/po
+* type (m) - receipt/po
 * details (o)
 * number (o) - payment number
 * date (o) - payment date
