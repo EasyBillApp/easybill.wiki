@@ -5,14 +5,14 @@ Request fields:
 * AppUnique (m)
 * UserId (m)
 * invoiceId (m)
-* type=c (m) - commercial payment
+* type=c (m) - receipt/po
 * details (o)
 * number (o) - payment number
 * date (o) - payment date
 * company (m) - payment company
 * amount (m) - payment amount 
 * currency (m) - payment currency
-* paymentType (m) - receipt/po
+
 
 
 Response:
