@@ -1,4 +1,4 @@
-> Update the company details
+> Update the company details. Updates only in case the field value is not null.
 
 Request fields:
 * SessionId (m)
