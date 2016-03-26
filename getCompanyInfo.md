@@ -1,4 +1,4 @@
-> Returns the companu details
+> Returns the company details
 
 Request fields:
 * SessionId (m)
