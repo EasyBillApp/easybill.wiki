@@ -9,12 +9,13 @@ Request fields:
 
 
 Response
-[
-	{
-	   "xCode": "123",
-	   "xType": "c",
-	   "xTime": "2016-01-01 12:00:00", 
-	   "xText": "Content",
-	}
-]
+
+	[
+		{
+		   "xCode": "123",
+		   "xType": "c",
+		   "xTime": "2016-01-01 12:00:00", 
+		   "xText": "Content",
+		}
+	]
 
